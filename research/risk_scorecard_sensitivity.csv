@@ -1,0 +1,10 @@
+cost of capital,penalty per breach (Rs lakh),cheapest policy,its cost / yr (Rs lakh)
+8%,0.0,LSTM (normal),18.477070881498797
+8%,2.0,LSTM (normal),25.248098918881976
+8%,10.0,Naive (normal),44.59433913314782
+12%,0.0,LSTM (normal),27.715606322248195
+12%,2.0,LSTM (normal),34.486634359631374
+12%,10.0,Naive (normal),55.11580776514229
+16%,0.0,LSTM (normal),36.954141762997594
+16%,2.0,LSTM (normal),43.725169800380776
+16%,10.0,Naive (normal),65.63727639713676

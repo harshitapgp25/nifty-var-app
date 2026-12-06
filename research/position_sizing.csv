@@ -1,0 +1,3 @@
+,avg exposure (Rs crore),P&L per year (Rs lakh),volatility per year (Rs lakh),return / risk,max drawdown (Rs lakh),worst day (Rs lakh),days losing more than budget
+Constant Rs 10 crore,10.0,183.96717553276426,177.8477295530863,1.034408344683711,-455.31128062046406,-128.05213207045261,48.0
+Sized to Rs 20 lakh budget (LSTM (normal)),8.766197575478907,140.45149865952973,126.19145589355638,1.1130032351635744,-262.7202474794559,-48.92161868327163,20.0
