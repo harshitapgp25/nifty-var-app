@@ -1,0 +1,41 @@
+name: Daily forecast
+
+on:
+  schedule:
+    - cron: "0 2 * * 1-5"      # 02:00 UTC = 07:30 IST, Monday to Friday (before the 09:15 NSE open)
+  workflow_dispatch:            # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-forecast
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Download data, retrain models, forecast
+        run: python -m pipeline.run_daily
+
+      - name: Commit the new forecast
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app_data
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Daily forecast $(TZ=Asia/Kolkata date +'%Y-%m-%d %H:%M IST')"
+          git pull --rebase
+          git push
