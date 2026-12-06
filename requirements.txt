@@ -1,0 +1,9 @@
+streamlit>=1.46
+altair>=5
+pandas>=2.1
+numpy>=1.26
+pyarrow>=14
+scipy>=1.11
+yfinance>=0.2.54
+lightgbm>=4.3
+arch>=6.3
