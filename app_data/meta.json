@@ -1,10 +1,10 @@
 {
-  "run_time_ist": "2026-12-07 16:25:13",
-  "data_to": "2026-12-07",
-  "forecast_for": "2026-12-08",
+  "run_time_ist": "2026-12-08 18:15:43",
+  "data_to": "2026-12-08",
+  "forecast_for": "2026-12-09",
   "week": [
-    "2026-12-08",
-    "2026-12-14"
+    "2026-12-09",
+    "2026-12-15"
   ],
   "notional_inr": 100000000,
   "risk_budget_99_inr": 2000000,
@@ -12,20 +12,20 @@
   "recommended_model": "HARX",
   "memo": {
     "model": "HARX",
-    "vol_1d_pct": 0.7646,
-    "VaR95_1d_lakh": 12.577,
-    "VaR99_1d_lakh": 17.7879,
-    "VaR95_1w_lakh": 30.3184,
-    "VaR99_1w_lakh": 42.8798,
+    "vol_1d_pct": 0.7921,
+    "VaR95_1d_lakh": 13.0288,
+    "VaR99_1d_lakh": 18.4268,
+    "VaR95_1w_lakh": 30.8509,
+    "VaR99_1w_lakh": 43.633,
     "breaches_250": 4,
     "basel_multiplier": 3.0,
     "basel_zone": "green",
     "breaches_to_next_zone": 1,
-    "capital_crore": 1.7792,
-    "carry_cost_per_day_inr": 8472.5229,
+    "capital_crore": 1.7861,
+    "carry_cost_per_day_inr": 8505.2397,
     "position_share": 1.0,
     "position_crore": 10.0,
-    "india_vix_now": 15.06,
+    "india_vix_now": 14.4325,
     "india_vix_threshold": 17.518,
     "high_vol_regime": false,
     "switch_model_today": "LightGBM"
@@ -34,7 +34,7 @@
     "1": {
       "HAR": 0.337,
       "GARCH": 0.3,
-      "LightGBM": 0.363
+      "LightGBM": 0.362
     },
     "5": {
       "HAR": 0.339,
@@ -44,21 +44,21 @@
   },
   "harx_coefficients": {
     "1": {
-      "const": -0.7486,
-      "lv_d": 0.2115,
-      "lv_w": 0.2108,
-      "lv_m": 0.2328,
-      "neg_ret": -2.6964,
-      "ivix_lvol": 0.1872,
-      "sp500_abs_ret": 4.1273,
+      "const": -0.7485,
+      "lv_d": 0.2116,
+      "lv_w": 0.2107,
+      "lv_m": 0.233,
+      "neg_ret": -2.6931,
+      "ivix_lvol": 0.1871,
+      "sp500_abs_ret": 4.1291,
       "days_to_next": 0.0322
     },
     "5": {
-      "const": -0.6967,
-      "lv_d": 0.1391,
+      "const": -0.6963,
+      "lv_d": 0.1392,
       "lv_w": 0.1769,
       "lv_m": 0.2703,
-      "neg_ret": -1.7491,
+      "neg_ret": -1.7408,
       "ivix_lvol": 0.231,
       "sp500_abs_ret": 2.7331,
       "days_to_next": 0.0062
@@ -102,9 +102,9 @@
   },
   "failed_optional_tickers": [],
   "eval_window": [
-    "2025-11-28",
-    "2026-12-04"
+    "2025-12-01",
+    "2026-12-07"
   ],
   "n_features": 61,
-  "runtime_seconds": 47
+  "runtime_seconds": 37
 }
