@@ -1,10 +1,10 @@
 {
-  "run_time_ist": "2026-12-09 19:40:01",
-  "data_to": "2026-12-09",
-  "forecast_for": "2026-12-10",
+  "run_time_ist": "2026-12-10 21:49:02",
+  "data_to": "2026-12-10",
+  "forecast_for": "2026-12-11",
   "week": [
-    "2026-12-10",
-    "2026-12-16"
+    "2026-12-11",
+    "2026-12-17"
   ],
   "notional_inr": 100000000,
   "risk_budget_99_inr": 2000000,
@@ -12,20 +12,20 @@
   "recommended_model": "HARX",
   "memo": {
     "model": "HARX",
-    "vol_1d_pct": 0.7548,
-    "VaR95_1d_lakh": 12.4156,
-    "VaR99_1d_lakh": 17.5596,
-    "VaR95_1w_lakh": 29.7556,
-    "VaR99_1w_lakh": 42.0839,
+    "vol_1d_pct": 0.7628,
+    "VaR95_1d_lakh": 12.5468,
+    "VaR99_1d_lakh": 17.7451,
+    "VaR95_1w_lakh": 29.8737,
+    "VaR99_1w_lakh": 42.2509,
     "breaches_250": 4,
     "basel_multiplier": 3.0,
     "basel_zone": "green",
     "breaches_to_next_zone": 1,
-    "capital_crore": 1.7874,
-    "carry_cost_per_day_inr": 8511.6147,
+    "capital_crore": 1.7909,
+    "carry_cost_per_day_inr": 8527.8944,
     "position_share": 1.0,
     "position_crore": 10.0,
-    "india_vix_now": 14.4325,
+    "india_vix_now": 14.52,
     "india_vix_threshold": 17.518,
     "high_vol_regime": false,
     "switch_model_today": "LightGBM"
@@ -48,19 +48,19 @@
       "lv_d": 0.2116,
       "lv_w": 0.2108,
       "lv_m": 0.2328,
-      "neg_ret": -2.6943,
+      "neg_ret": -2.693,
       "ivix_lvol": 0.1872,
-      "sp500_abs_ret": 4.1294,
+      "sp500_abs_ret": 4.1316,
       "days_to_next": 0.0322
     },
     "5": {
-      "const": -0.6966,
+      "const": -0.6967,
       "lv_d": 0.1392,
       "lv_w": 0.1771,
       "lv_m": 0.2702,
-      "neg_ret": -1.7406,
+      "neg_ret": -1.7402,
       "ivix_lvol": 0.2309,
-      "sp500_abs_ret": 2.7361,
+      "sp500_abs_ret": 2.7384,
       "days_to_next": 0.0062
     }
   },
@@ -102,9 +102,9 @@
   },
   "failed_optional_tickers": [],
   "eval_window": [
-    "2025-12-02",
-    "2026-12-08"
+    "2025-12-03",
+    "2026-12-09"
   ],
   "n_features": 61,
-  "runtime_seconds": 56
+  "runtime_seconds": 54
 }
