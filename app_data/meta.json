@@ -1,5 +1,5 @@
 {
-  "run_time_ist": "2026-12-14 22:17:47",
+  "run_time_ist": "2026-12-16 02:38:32",
   "data_to": "2026-12-14",
   "forecast_for": "2026-12-15",
   "week": [
@@ -12,20 +12,20 @@
   "recommended_model": "HARX",
   "memo": {
     "model": "HARX",
-    "vol_1d_pct": 0.7656,
-    "VaR95_1d_lakh": 12.5924,
-    "VaR99_1d_lakh": 17.8096,
-    "VaR95_1w_lakh": 29.9862,
-    "VaR99_1w_lakh": 42.41,
+    "vol_1d_pct": 0.8033,
+    "VaR95_1d_lakh": 13.2123,
+    "VaR99_1d_lakh": 18.6865,
+    "VaR95_1w_lakh": 30.9532,
+    "VaR99_1w_lakh": 43.7778,
     "breaches_250": 4,
     "basel_multiplier": 3.0,
     "basel_zone": "green",
     "breaches_to_next_zone": 1,
-    "capital_crore": 1.7935,
-    "carry_cost_per_day_inr": 8540.3624,
+    "capital_crore": 1.7949,
+    "carry_cost_per_day_inr": 8546.9644,
     "position_share": 1.0,
     "position_crore": 10.0,
-    "india_vix_now": 14.9675,
+    "india_vix_now": 14.97,
     "india_vix_threshold": 17.518,
     "high_vol_regime": false,
     "switch_model_today": "LightGBM"
@@ -39,7 +39,7 @@
     "5": {
       "HAR": 0.34,
       "GARCH": 0.296,
-      "LightGBM": 0.364
+      "LightGBM": 0.363
     }
   },
   "harx_coefficients": {
@@ -106,5 +106,5 @@
     "2026-12-11"
   ],
   "n_features": 61,
-  "runtime_seconds": 39
+  "runtime_seconds": 36
 }
