@@ -1,10 +1,10 @@
 {
-  "run_time_ist": "2026-12-21 13:50:10",
-  "data_to": "2026-12-18",
-  "forecast_for": "2026-12-21",
+  "run_time_ist": "2026-12-22 13:54:59",
+  "data_to": "2026-12-21",
+  "forecast_for": "2026-12-22",
   "week": [
-    "2026-12-21",
-    "2026-12-25"
+    "2026-12-22",
+    "2026-12-28"
   ],
   "notional_inr": 100000000,
   "risk_budget_99_inr": 2000000,
@@ -12,20 +12,20 @@
   "recommended_model": "HARX",
   "memo": {
     "model": "HARX",
-    "vol_1d_pct": 0.8383,
-    "VaR95_1d_lakh": 13.7883,
-    "VaR99_1d_lakh": 19.5011,
-    "VaR95_1w_lakh": 30.473,
-    "VaR99_1w_lakh": 43.0985,
+    "vol_1d_pct": 0.7288,
+    "VaR95_1d_lakh": 11.9872,
+    "VaR99_1d_lakh": 16.9538,
+    "VaR95_1w_lakh": 28.6214,
+    "VaR99_1w_lakh": 40.4798,
     "breaches_250": 4,
     "basel_multiplier": 3.0,
     "basel_zone": "green",
     "breaches_to_next_zone": 1,
-    "capital_crore": 1.8089,
-    "carry_cost_per_day_inr": 8613.949,
+    "capital_crore": 1.8119,
+    "carry_cost_per_day_inr": 8628.0338,
     "position_share": 1.0,
     "position_crore": 10.0,
-    "india_vix_now": 13.39,
+    "india_vix_now": 13.62,
     "india_vix_threshold": 17.518,
     "high_vol_regime": false,
     "switch_model_today": "LightGBM"
@@ -44,24 +44,24 @@
   },
   "harx_coefficients": {
     "1": {
-      "const": -0.7476,
+      "const": -0.7457,
       "lv_d": 0.2111,
-      "lv_w": 0.2112,
-      "lv_m": 0.2329,
-      "neg_ret": -2.6985,
-      "ivix_lvol": 0.1874,
-      "sp500_abs_ret": 4.1168,
-      "days_to_next": 0.0322
+      "lv_w": 0.2113,
+      "lv_m": 0.2328,
+      "neg_ret": -2.6995,
+      "ivix_lvol": 0.1878,
+      "sp500_abs_ret": 4.1026,
+      "days_to_next": 0.032
     },
     "5": {
-      "const": -0.6953,
+      "const": -0.6952,
       "lv_d": 0.139,
-      "lv_w": 0.1775,
+      "lv_w": 0.1776,
       "lv_m": 0.27,
-      "neg_ret": -1.7412,
+      "neg_ret": -1.7426,
       "ivix_lvol": 0.2311,
-      "sp500_abs_ret": 2.7243,
-      "days_to_next": 0.0061
+      "sp500_abs_ret": 2.7222,
+      "days_to_next": 0.0062
     }
   },
   "lightgbm": {
@@ -102,9 +102,9 @@
   },
   "failed_optional_tickers": [],
   "eval_window": [
-    "2025-12-11",
-    "2026-12-17"
+    "2025-12-12",
+    "2026-12-18"
   ],
   "n_features": 61,
-  "runtime_seconds": 35
+  "runtime_seconds": 62
 }
