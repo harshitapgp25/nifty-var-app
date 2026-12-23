@@ -1,10 +1,10 @@
 {
-  "run_time_ist": "2026-12-22 13:54:59",
-  "data_to": "2026-12-21",
-  "forecast_for": "2026-12-22",
+  "run_time_ist": "2026-12-23 13:45:21",
+  "data_to": "2026-12-22",
+  "forecast_for": "2026-12-23",
   "week": [
-    "2026-12-22",
-    "2026-12-28"
+    "2026-12-23",
+    "2026-12-29"
   ],
   "notional_inr": 100000000,
   "risk_budget_99_inr": 2000000,
@@ -12,17 +12,17 @@
   "recommended_model": "HARX",
   "memo": {
     "model": "HARX",
-    "vol_1d_pct": 0.7288,
-    "VaR95_1d_lakh": 11.9872,
-    "VaR99_1d_lakh": 16.9538,
-    "VaR95_1w_lakh": 28.6214,
-    "VaR99_1w_lakh": 40.4798,
+    "vol_1d_pct": 0.7867,
+    "VaR95_1d_lakh": 12.94,
+    "VaR99_1d_lakh": 18.3013,
+    "VaR95_1w_lakh": 30.8235,
+    "VaR99_1w_lakh": 43.5943,
     "breaches_250": 4,
     "basel_multiplier": 3.0,
     "basel_zone": "green",
     "breaches_to_next_zone": 1,
-    "capital_crore": 1.8119,
-    "carry_cost_per_day_inr": 8628.0338,
+    "capital_crore": 1.8183,
+    "carry_cost_per_day_inr": 8658.4306,
     "position_share": 1.0,
     "position_crore": 10.0,
     "india_vix_now": 13.62,
@@ -44,23 +44,23 @@
   },
   "harx_coefficients": {
     "1": {
-      "const": -0.7457,
-      "lv_d": 0.2111,
-      "lv_w": 0.2113,
-      "lv_m": 0.2328,
-      "neg_ret": -2.6995,
-      "ivix_lvol": 0.1878,
-      "sp500_abs_ret": 4.1026,
-      "days_to_next": 0.032
+      "const": -0.7456,
+      "lv_d": 0.211,
+      "lv_w": 0.2114,
+      "lv_m": 0.2329,
+      "neg_ret": -2.6991,
+      "ivix_lvol": 0.1877,
+      "sp500_abs_ret": 4.1014,
+      "days_to_next": 0.0319
     },
     "5": {
-      "const": -0.6952,
+      "const": -0.6949,
       "lv_d": 0.139,
-      "lv_w": 0.1776,
+      "lv_w": 0.1777,
       "lv_m": 0.27,
-      "neg_ret": -1.7426,
+      "neg_ret": -1.7433,
       "ivix_lvol": 0.2311,
-      "sp500_abs_ret": 2.7222,
+      "sp500_abs_ret": 2.7191,
       "days_to_next": 0.0062
     }
   },
@@ -102,9 +102,9 @@
   },
   "failed_optional_tickers": [],
   "eval_window": [
-    "2025-12-12",
-    "2026-12-18"
+    "2025-12-15",
+    "2026-12-21"
   ],
   "n_features": 61,
-  "runtime_seconds": 62
+  "runtime_seconds": 45
 }
